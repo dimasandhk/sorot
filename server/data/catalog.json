@@ -1,0 +1,1381 @@
+[
+ {
+  "id": "big-buck-bunny",
+  "title": "Big Buck Bunny",
+  "year": 2008,
+  "genres": [
+   "Animation",
+   "Comedy"
+  ],
+  "by": "Blender Foundation",
+  "overview": {
+   "en": "Big Buck Bunny (code-named Project Peach) is a 2008 animated comedy short film featuring animals of the forest, made by the Blender Institute, part of the Blender Foundation. Like the foundation's previous film, Elephants Dream, the film was made using Blender, a free and open-source software application for 3D computer modeling and animation developed by the same foundation. Unlike that earlier project, the tone and visuals departed from a cryptic story and dark visuals to one of comedy, cartoons, and light-heartedness.",
+   "id": "Big Buck Bunny (codename Peach) adalah film komedi animasi pendek dari Blender Institute, bagian dari Blender Foundation. seperti film sebelumnya dari yayasan yang sama, Elephants Dream, film ini dibuat menggunakan Blender, aplikasi software gratis untuk animasi yang dibuat oleh yayasan yang sama. Film ini dirilis sebagai Film sumber terbuka dibawah atribusi lisensi Creative Commons 3.0"
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+  "poster": "/posters/big-buck-bunny.webp",
+  "backdrop": "/stills/big-buck-bunny.webp",
+  "duration": 597,
+  "sources": [
+   {
+    "label": "Mux",
+    "type": "hls",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "height": 0,
+    "duration": 0,
+    "page": "https://en.wikipedia.org/wiki/Big_Buck_Bunny",
+    "licence": "http://creativecommons.org/licenses/by/3.0/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+    "height": 360,
+    "duration": 597,
+    "page": "https://archive.org/details/BigBuckBunny_124",
+    "licence": "http://creativecommons.org/licenses/by/3.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4",
+    "height": 240,
+    "duration": 596,
+    "page": "https://archive.org/details/BigBuckBunny_328",
+    "licence": "http://creativecommons.org/licenses/by/3.0/us/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "tears-of-steel",
+  "title": "Tears of Steel",
+  "year": 2012,
+  "genres": [
+   "Science Fiction"
+  ],
+  "by": "Blender Foundation",
+  "overview": {
+   "en": "Tears of Steel (code-named Project Mango) is a short science fiction film by producer Ton Roosendaal and director/writer Ian Hubert. The film is both live-action and CGI; it was made using new enhancements to the visual effects capabilities of Blender, a free and open-source 3D computer graphics app. Set in a dystopian future, the short film features a group of warriors and scientists who gather at the Oude Kerk in Amsterdam in a desperate attempt to save the world from destructive robots.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Tears_of_Steel",
+  "poster": "/posters/tears-of-steel.webp",
+  "backdrop": "/stills/tears-of-steel.webp",
+  "duration": 734,
+  "sources": [
+   {
+    "label": "Unified Streaming",
+    "type": "hls",
+    "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+    "height": 0,
+    "duration": 0,
+    "page": "https://en.wikipedia.org/wiki/Tears_of_Steel",
+    "licence": "http://creativecommons.org/licenses/by/3.0/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4",
+    "height": 360,
+    "duration": 734,
+    "page": "https://archive.org/details/Tears-of-Steel",
+    "licence": "http://creativecommons.org/licenses/by/3.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "sintel",
+  "title": "Sintel",
+  "year": 2010,
+  "genres": [
+   "Animation",
+   "Fantasy"
+  ],
+  "by": "Blender Foundation",
+  "overview": {
+   "en": "Sintel (code-named Project Durian during production) is a 2010 animated fantasy short film and the third Blender \"open movie\". It was produced by Ton Roosendaal, chairman of the Blender Foundation, written by Esther Wouda, directed by Colin Levy, at the time an artist at Pixar and art direction by David Revoy, who is known for Pepper&Carrot, a  free and open source webcomic series. It was made at the Blender Institute, part of the Blender Foundation. The plot follows the character, Sintel, who is tracking down her pet Scales, a dragon.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Sintel",
+  "poster": "/posters/sintel.webp",
+  "backdrop": "/stills/sintel.webp",
+  "duration": 888,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Sintel/sintel-2048-surround.mp4",
+    "height": 872,
+    "duration": 888,
+    "page": "https://archive.org/details/Sintel",
+    "licence": "http://creativecommons.org/licenses/by/3.0/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Sintel/sintel-2048-surround_512kb.mp4",
+    "height": 240,
+    "duration": 888,
+    "page": "https://archive.org/details/Sintel",
+    "licence": "http://creativecommons.org/licenses/by/3.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "cosmos-laundromat",
+  "title": "Cosmos Laundromat",
+  "year": 2015,
+  "genres": [
+   "Animation",
+   "Fantasy"
+  ],
+  "by": "Blender Foundation",
+  "overview": {
+   "en": "Cosmos Laundromat: First Cycle, developed under the code name Project Gooseberry, is 2015 animated absurdist science fantasy short film directed by Mathieu Auvray, written by Esther Wouda, and produced by Ton Roosendaal. It is the Blender Institute's 5th \"open movie\" project, and was made utilizing the Blender software. The film focuses around a depressed and suicidal sheep named Franck who is offered \"all the lives he ever wanted\" by a mysterious salesman named Victor. On August 10, 2015, it was released to YouTube. The film was originally intended to kickstart a feature-length film.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Cosmos_Laundromat",
+  "poster": "/posters/cosmos-laundromat.webp",
+  "backdrop": "/stills/cosmos-laundromat.webp",
+  "duration": 731,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20(1080p).mp4",
+    "height": 804,
+    "duration": 731,
+    "page": "https://archive.org/details/CosmosLaundromatFirstCycle",
+    "licence": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English",
+    "url": "/subs/cosmos-laundromat.en.srt"
+   },
+   {
+    "lang": "es",
+    "label": "Español",
+    "url": "/subs/cosmos-laundromat.es.srt"
+   },
+   {
+    "lang": "fr",
+    "label": "Français",
+    "url": "/subs/cosmos-laundromat.fr.srt"
+   },
+   {
+    "lang": "it",
+    "label": "Italiano",
+    "url": "/subs/cosmos-laundromat.it.srt"
+   }
+  ]
+ },
+ {
+  "id": "elephants-dream",
+  "title": "Elephants Dream",
+  "year": 2006,
+  "genres": [
+   "Animation",
+   "Science Fiction"
+  ],
+  "by": "Blender Foundation",
+  "overview": {
+   "en": "Elephants Dream (code-named Project Orange during production and originally titled Machina) is a 2006 Dutch animated experimental science fantasy short film produced by Blender Foundation using, almost exclusively, free and open-source software. The film is English-language and includes subtitles in over 30 languages.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Elephants_Dream",
+  "poster": "/posters/elephants-dream.webp",
+  "backdrop": "/stills/elephants-dream.webp",
+  "duration": 654,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/ElephantsDream/ed_1024.mp4",
+    "height": 360,
+    "duration": 654,
+    "page": "https://archive.org/details/ElephantsDream",
+    "licence": "http://creativecommons.org/licenses/by/3.0/us/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/ElephantsDream/ed_hd_512kb.mp4",
+    "height": 240,
+    "duration": 654,
+    "page": "https://archive.org/details/ElephantsDream",
+    "licence": "http://creativecommons.org/licenses/by/3.0/us/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "spring",
+  "title": "Spring",
+  "year": 2019,
+  "genres": [
+   "Animation",
+   "Fantasy"
+  ],
+  "by": "Blender Foundation",
+  "overview": {
+   "en": "Spring is a 2019 animated fantasy short film written and directed by Andreas Goralczyk and produced by Ton Roosendaal and Francesco Siddi. It is the Blender Institute's 12th \"open movie\", and was made utilizing the open-source software, Blender. The film is about a young shepherd and her dog confronting ancient spirits in order to bring about the change of seasons. The film was funded by the Blender Foundation, with donations from the Blender community. The film and any material made in the studio was released under a Creative Commons License.",
+   "id": "Spring adalah film animasi pendek bergenre fantasi tahun 2019 yang ditulis dan disutradarai oleh Andreas Goralczyk dan diproduksi oleh Ton Roosendaal dan Francesco Siddi. Ini adalah \"film terbuka\" ke-12 dari Blender Institute, dan dibuat menggunakan perangkat lunak sumber terbuka, Blender. Film ini berkisah tentang seorang gembala muda dan anjingnya yang menghadapi roh-roh kuno untuk mewujudkan pergantian musim. Film ini didanai oleh Blender Foundation, dengan sumbangan dari komunitas Blender. Film dan materi apa pun yang dibuat di studio dirilis di bawah Lisensi Creative Commons."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Spring_(2019_film)",
+  "poster": "/posters/spring.webp",
+  "backdrop": "/stills/spring.webp",
+  "duration": 464,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4",
+    "height": 480,
+    "duration": 464,
+    "page": "https://archive.org/details/spring_blenderopenmovie",
+    "licence": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "sita-sings-the-blues",
+  "title": "Sita Sings the Blues",
+  "year": 2008,
+  "genres": [
+   "Animation",
+   "Music"
+  ],
+  "by": "Nina Paley",
+  "overview": {
+   "en": "Sita Sings the Blues is a 2008 American  independent animated musical romantic comedy-drama film written, directed, produced and animated by American artist Nina Paley. It intersperses events from the Ramayana, light-hearted but knowledgeable discussion of historical background by a trio of Indian shadow puppets, musical interludes voiced with tracks by Annette Hanshaw and scenes from the artist's own life. The ancient mythological and modern biographical plot are parallel tales, sharing numerous themes.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Sita_Sings_the_Blues",
+  "poster": "/posters/sita-sings-the-blues.webp",
+  "backdrop": "/stills/sita-sings-the-blues.webp",
+  "duration": 4891,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues_720p.mp4",
+    "height": 720,
+    "duration": 4891,
+    "page": "https://archive.org/details/Sita_Sings_the_Blues",
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues_480p_2150kbps.mp4",
+    "height": 480,
+    "duration": 4891,
+    "page": "https://archive.org/details/Sita_Sings_the_Blues",
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/Sita1080pFLAC/Sita_Sings_The_Blues_UNofficial_DVD_by_Drakar2007_including_subtitles_and_commentary.mp4",
+    "height": 480,
+    "duration": 4896,
+    "page": "https://archive.org/details/Sita1080pFLAC",
+    "licence": "http://creativecommons.org/licenses/by-sa/3.0/us/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/Sita1080pFLAC/SitaSingsTheBlues_ipod12fps.mp4",
+    "height": 180,
+    "duration": 4891,
+    "page": "https://archive.org/details/Sita1080pFLAC",
+    "licence": "http://creativecommons.org/licenses/by-sa/3.0/us/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English (auto)",
+    "url": "/subs/sita-sings-the-blues.en.srt"
+   }
+  ]
+ },
+ {
+  "id": "night-of-the-living-dead",
+  "title": "Night of the Living Dead",
+  "year": 1968,
+  "genres": [
+   "Horror"
+  ],
+  "overview": {
+   "en": "Night of the Living Dead is a 1968 American zombie horror film directed, photographed, and edited by George A. Romero, written by Romero and John Russo, and produced by Russell W. Streiner and Karl Hardman. The independent film's ensemble cast—which includes Duane Jones, Judith O'Dea, Marilyn Eastman, Karl Hardman, Judith Ridley, and Keith Wayne—star as a group of people trapped in a farmhouse in rural Pennsylvania, under assault by flesh-eating reanimated corpses.",
+   "id": "Night of the Living Dead adalah sebuah film horor independen Amerika 1968 yang disutradarai oleh George A. Romero, ditulis oleh Romero dan John Russo, dan dibintangi oleh Duane Jones dan Judith O'Dea. Ceritanya mengisahkan Ben (Jones), Barbra (O'Dea), dan lima orang lainnya terjebak di sebuah rumah desa di barat Pennsylvania, di mana mereka dikepung oleh sekelompok besar monster \"mayat hidup\"."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Night_of_the_Living_Dead",
+  "poster": "/posters/night-of-the-living-dead.webp",
+  "backdrop": "/stills/night-of-the-living-dead.webp",
+  "duration": 5753,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead_PS3.mp4",
+    "height": 1080,
+    "duration": 5753,
+    "page": "https://archive.org/details/Night.Of.The.Living.Dead_1080p",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead_720p.mp4",
+    "height": 480,
+    "duration": 5753,
+    "page": "https://archive.org/details/Night.Of.The.Living.Dead_1080p",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/night_of_the_living_dead_dvd/Night.mp4",
+    "height": 480,
+    "duration": 5732,
+    "page": "https://archive.org/details/night_of_the_living_dead_dvd",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English (auto)",
+    "url": "/subs/night-of-the-living-dead.en.srt"
+   }
+  ]
+ },
+ {
+  "id": "his-girl-friday",
+  "title": "His Girl Friday",
+  "year": 1940,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "overview": {
+   "en": "His Girl Friday is a 1940 American screwball comedy film directed by Howard Hawks, starring Cary Grant and Rosalind Russell and featuring Ralph Bellamy and Gene Lockhart. It was released by Columbia Pictures. The plot centers on a newspaper editor named Walter Burns who is about to lose his ace reporter and ex-wife, Hildy Johnson, newly engaged to another man. Burns suggests they cover one more story together, getting themselves entangled in the case of murderer Earl Williams as Burns desperately tries to win back his wife.",
+   "id": "His Girl Friday adalah sebuah film komedi screwball Amerika tahun 1940 garapan Howard Hawks, dari sebuah adaptasi buatan Charles Lederer, Ben Hecht dan Charles MacArthur dari drama The Front Page karya Hecht dan MacArthur. Ini adalah kedua kalinya drama tersebut diadaptasi untuk layar lebar, yang pertama adalah film tahun 1931 yang juga berjudul The Front Page. Perubahan besar dalam versi ini, yang diperkenalkan oleh Hawks, adalah bahwa peran Hildy Johnson adalah seorang wanita."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/His_Girl_Friday",
+  "poster": "/posters/his-girl-friday.webp",
+  "backdrop": "/stills/his-girl-friday.webp",
+  "duration": 5505,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
+    "height": 480,
+    "duration": 5505,
+    "page": "https://archive.org/details/his_girl_friday",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/his_girl_friday/his_girl_friday_512kb.mp4",
+    "height": 240,
+    "duration": 5505,
+    "page": "https://archive.org/details/his_girl_friday",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/HisGirlFriday/MoviePowderPresentsHisGirlFriday.mp4",
+    "height": 480,
+    "duration": 5292,
+    "page": "https://archive.org/details/HisGirlFriday",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/HisGirlFriday/MoviePowderPresentsHisGirlFriday_512kb.mp4",
+    "height": 240,
+    "duration": 5292,
+    "page": "https://archive.org/details/HisGirlFriday",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English (auto)",
+    "url": "/subs/his-girl-friday.en.srt"
+   }
+  ]
+ },
+ {
+  "id": "charade",
+  "title": "Charade",
+  "year": 1963,
+  "genres": [
+   "Mystery",
+   "Romance"
+  ],
+  "overview": {
+   "en": "Charade is a 1963 American romantic screwball comedy mystery film produced and directed by Stanley Donen, written by Peter Stone and Marc Behm, and starring Cary Grant and Audrey Hepburn. The cast also features Walter Matthau, James Coburn, George Kennedy, Dominique Minot, Ned Glass and Jacques Marin. It spans three genres: suspense thriller, romance and comedy.",
+   "id": "Charade adalah sebuah film misteri komedi romansa Amerika Serikat tahun 1963 garapan Stanley Donen, ditulis oleh Peter Stone dan Marc Behm, dan dibintangi oleh Cary Grant dan Audrey Hepburn. Film tersebut juga dibintangi oleh Walter Matthau, James Coburn, George Kennedy, Dominique Minot, Ned Glass, dan Jacques Marin."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Charade_(1963_film)",
+  "poster": "/posters/charade.webp",
+  "backdrop": "/stills/charade.webp",
+  "duration": 6816,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-walter-matthau-1080p-reup/Charade%20(1963)%20%5B720p%20Blu-Ray%20Rip%5D.ia.mp4",
+    "height": 720,
+    "duration": 6816,
+    "page": "https://archive.org/details/charade-1963-cary-grant-audrey-hepburn-walter-matthau-1080p-reup",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie/Charade_READY.mp4",
+    "height": 720,
+    "duration": 6785,
+    "page": "https://archive.org/details/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "nosferatu",
+  "title": "Nosferatu",
+  "year": 1922,
+  "genres": [
+   "Horror",
+   "Silent"
+  ],
+  "overview": {
+   "en": "Nosferatu: A Symphony of Horror (German: Nosferatu – Eine Symphonie des Grauens) is a 1922 silent vampire film directed by F. W. Murnau from a screenplay by Henrik Galeen. It stars Max Schreck as Count Orlok, a vampire who preys on the wife (Greta Schröder) of his estate agent (Gustav von Wangenheim) and brings a plague to their town.",
+   "id": "Nosferatu, eine Symphonie des Grauens (bahasa Inggris: [Nosferatu: A Symphony of Horror] Galat: {{Lang}}: text has italic markup (bantuan); juga dikenal sebagai Nosferatu: A Symphony of Terror atau Nosferatu saja) adalah film horor Jerman tahun 1922 yang disutradarai oleh F. W. Murnau dan dibintangi oleh Max Schreck. Proses syutingnya dilakukan pada tahun 1921."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Nosferatu",
+  "poster": "/posters/nosferatu.webp",
+  "backdrop": "/stills/nosferatu.webp",
+  "duration": 1191,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Nosferatu_DVD_quality/nosferatu-4of5_512kb.mp4",
+    "height": 240,
+    "duration": 1191,
+    "page": "https://archive.org/details/Nosferatu_DVD_quality",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/Nosferatu1922/Nosferatu.mp4",
+    "height": 480,
+    "duration": 5514,
+    "page": "https://archive.org/details/Nosferatu1922",
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/Nosferatu1922/Nosferatu-smaller2.mp4",
+    "height": 240,
+    "duration": 5514,
+    "page": "https://archive.org/details/Nosferatu1922",
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "the-cabinet-of-dr-caligari",
+  "title": "The Cabinet of Dr. Caligari",
+  "year": 1920,
+  "genres": [
+   "Horror",
+   "Silent"
+  ],
+  "overview": {
+   "en": "The Cabinet of Dr. Caligari (German: Das Cabinet des Dr. Caligari) is a 1920 German silent horror film directed by Robert Wiene and written by Hans Janowitz and Carl Mayer. The quintessential work of early German Expressionist cinema, it tells the story of a hypnotist (Werner Krauss) who uses a somnambulist Cesare (Conrad Veidt) to commit murders. The film features a dark, twisted visual style, with sharp-pointed forms; oblique, curving lines; structures and landscapes that lean and twist in unusual angles; and shadows and streaks of light painted directly onto the sets.",
+   "id": "The Cabinet of Dr. Caligari (Jerman: Das Cabinet des Dr. Caligari) adalah sebuah film horor bisu Jerman tahun 1920 yang disutradarai oleh Robert Wiene serta ditulis oleh Hans Janowitz dan Carl Mayer. Sebagai karya klasik utama dari era awal sinema Ekspresionis Jerman, film ini mengisahkan seorang ahli hipnosis (Werner Krauss) yang memanfaatkan seorang somnambulis bernama Cesare (Conrad Veidt) untuk melakukan serangkaian pembunuhan."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/The_Cabinet_of_Dr._Caligari",
+  "poster": "/posters/the-cabinet-of-dr-caligari.webp",
+  "backdrop": "/stills/the-cabinet-of-dr-caligari.webp",
+  "duration": 3061,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari/The_Cabinet_of_Dr._Caligari_512kb.mp4",
+    "height": 240,
+    "duration": 3061,
+    "page": "https://archive.org/details/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "the-general",
+  "title": "The General",
+  "year": 1926,
+  "genres": [
+   "Comedy",
+   "Silent"
+  ],
+  "overview": {
+   "en": "The General is a 1926 American silent comedy film released by United Artists. It was inspired by the Great Locomotive Chase, a true story of an event that occurred during the American Civil War. The story was adapted from the 1889 memoir The Great Locomotive Chase by William Pittenger. The film stars Buster Keaton, who also co-directed it along with Clyde Bruckman.",
+   "id": "The General adalah sebuah film komedi bisu Amerika 1926 yang dirilis oleh United Artists. Film tersebut terinspirasi dari Great Locomotive Chase, sebuah kisah nyata dari sebuah peristiwa yang terjadi saat Perang Saudara Amerika. Ceritanya diadaptasi dari memoir The Great Locomotive Chase karya William Pittenger. Film tersebut dibintangi oleh Buster Keaton yang menggarapnya dengan Clyde Bruckman."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/The_General_(1926_film)",
+  "poster": "/posters/the-general.webp",
+  "backdrop": "/stills/the-general.webp",
+  "duration": 4724,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/The_General_Buster_Keaton/The_General.mp4",
+    "height": 480,
+    "duration": 4724,
+    "page": "https://archive.org/details/The_General_Buster_Keaton",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/The_General_Buster_Keaton/The_General_512kb.mp4",
+    "height": 240,
+    "duration": 4724,
+    "page": "https://archive.org/details/The_General_Buster_Keaton",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/TheGeneral/The_General_512kb.mp4",
+    "height": 240,
+    "duration": 4039,
+    "page": "https://archive.org/details/TheGeneral",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "sherlock-jr",
+  "title": "Sherlock Jr.",
+  "year": 1924,
+  "genres": [
+   "Comedy",
+   "Silent"
+  ],
+  "overview": {
+   "en": "Sherlock Jr. is a 1924 American silent comedy film directed by and starring Buster Keaton and written by Clyde Bruckman, Jean Havez, and Joseph A. Mitchell. It features Kathryn McGuire, Joe Keaton, and Ward Crane.",
+   "id": "Sherlock Jr. adalah sebuah film komedi film bisu Amerika 1924 yang disutradarai dan dibintangi oleh Buster Keaton dan ditulis oleh Clyde Bruckman, Jean Havez dan Joseph A. Mitchell. Film tersebut menampilkan Kathryn McGuire, Joe Keaton dan Ward Crane."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Sherlock_Jr.",
+  "poster": "/posters/sherlock-jr.webp",
+  "backdrop": "/stills/sherlock-jr.webp",
+  "duration": 2674,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/sherlockjr1924_201909/Sherlock%20Jr.%20-%20Buster%20Keaton%20(1924)%20HD%20%5B720p%5D.mp4",
+    "height": 720,
+    "duration": 2674,
+    "page": "https://archive.org/details/sherlockjr1924_201909",
+    "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "battleship-potemkin",
+  "title": "Battleship Potemkin",
+  "year": 1925,
+  "genres": [
+   "Drama",
+   "Silent"
+  ],
+  "overview": {
+   "en": "Battleship Potemkin is a 1925 Soviet silent epic film produced by Mosfilm. Directed and co-written by Sergei Eisenstein, it presents a dramatization of the mutiny that occurred in 1905 when the crew of the Russian battleship Potemkin rebelled against their officers.",
+   "id": "Kapal Tempur Potyomkin (bahasa Rusia: Броненосец «Потёмкин», Bronenosets Po'tyomkin) merupakan film bisu yang disutradarai oleh Sergei Eisenstein dan diproduksi oleh Mosfilm pada tahun 1925 di Uni Soviet. Film ini menampilkan dramatisasi pemberontakan awak kapal perang Rusia, Potemkin, terhadap pemimpin mereka di bawah rezim tsar pada tahun 1905."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Battleship_Potemkin",
+  "poster": "/posters/battleship-potemkin.webp",
+  "backdrop": "/stills/battleship-potemkin.webp",
+  "duration": 4381,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/BattleshipPotemkin/Battleship_Potemkin_512kb.mp4",
+    "height": 240,
+    "duration": 4381,
+    "page": "https://archive.org/details/BattleshipPotemkin",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/BattleshipPotemkin1925/Battleship%20Potemkin%20(1925).mp4",
+    "height": 720,
+    "duration": 4297,
+    "page": "https://archive.org/details/BattleshipPotemkin1925",
+    "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "the-phantom-of-the-opera",
+  "title": "The Phantom of the Opera",
+  "year": 1925,
+  "genres": [
+   "Horror",
+   "Silent"
+  ],
+  "overview": {
+   "en": "The Phantom of the Opera is a 1925 American silent gothic horror film adaptation of Gaston Leroux's 1910 novel of the same name directed by Rupert Julian and starring Lon Chaney in the title role of the deformed Phantom who haunts the Paris Opera House, causing murder and mayhem in an attempt to make the woman he loves a star. The film remains most famous for Chaney's ghastly, self-devised make-up, which was kept a studio secret until the film's premiere. The picture also features Mary Philbin, Norman Kerry, Arthur Edmund Carewe, Gibson Gowland, John St. Polis and Snitz Edwards.",
+   "id": "The Phantom of the Opera adalah sebuah adaptasi film horor bisu Amerika tahun 1925 dari novel tahun 1910 Le Fantôme de l'Opéra karya Gaston Leroux, yang disutradarai oleh Rupert Julian dan dibintangi oleh Lon Chaney, Sr. dalam peran utama. Film tersebut juga menampilkan Mary Philbin, Norman Kerry, Arthur Edmund Carewe, Gibson Gowland, John St. Polis, dan Snitz Edwards."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1925_film)",
+  "poster": "/posters/the-phantom-of-the-opera.webp",
+  "backdrop": "/stills/the-phantom-of-the-opera.webp",
+  "duration": 6389,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4",
+    "height": 240,
+    "duration": 6389,
+    "page": "https://archive.org/details/ThePhantomoftheOpera",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/ThePhantomOfTheOpera_364/ThePhantomOfTheOperaPresentedByMoviePowder_512kb.mp4",
+    "height": 240,
+    "duration": 6391,
+    "page": "https://archive.org/details/ThePhantomOfTheOpera_364",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "haxan",
+  "title": "Häxan",
+  "year": 1922,
+  "genres": [
+   "Horror",
+   "Silent"
+  ],
+  "overview": {
+   "en": "Häxan (Swedish: [ˈhɛ̂ksan], The Witch; Heksen Danish: [hɛksən], The Witch; English: The Witches; released in the US in 1968 as Witchcraft Through the Ages) is a 1922 Swedish-Danish silent horror essay film written and directed by Benjamin Christensen. Consisting partly of documentary-style storytelling as well as dramatized narrative sequences, the film purports to chart the historical roots and superstitions surrounding witchcraft, beginning in the Middle Ages through the 20th century.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/H%C3%A4xan",
+  "poster": "/posters/haxan.webp",
+  "backdrop": "/stills/haxan.webp",
+  "duration": 6293,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Haxan_tinted_and_subtitled/Haxan_512kb.mp4",
+    "height": 240,
+    "duration": 6293,
+    "page": "https://archive.org/details/Haxan_tinted_and_subtitled",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/haxan-1922_202312/H%C3%A4xan%20(1922).mp4",
+    "height": 480,
+    "duration": 6345,
+    "page": "https://archive.org/details/haxan-1922_202312",
+    "licence": "https://creativecommons.org/publicdomain/mark/1.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "house-on-haunted-hill",
+  "title": "House on Haunted Hill",
+  "year": 1959,
+  "genres": [
+   "Horror"
+  ],
+  "overview": {
+   "en": "House on Haunted Hill is a 1958 American horror film produced and directed by William Castle, written by Robb White and starring Vincent Price, Carol Ohmart, Richard Long, Alan Marshal, Carolyn Craig, Julie Mitchum, and Elisha Cook Jr. Price plays an eccentric millionaire, Frederick Loren, who, along with his wife Annabelle, has invited five people to the house for a \"haunted house\" party. Whoever stays in the house for one night will earn $10,000. As the night progresses, the guests are trapped within the house with an assortment of terrors.",
+   "id": "House on Haunted Hill adalah sebuah film horor adikodrati Amerika Serikat tahun 1959 yang diproduksi dan disutradarai oleh William Castle, ditulis oleh Robb White dan dibintangi oleh Vincent Price, Carol Ohmart, Richard Long, Alan Marshal, Carolyn Craig dan Elisha Cook Jr. Price yang berperan sebagai jutawan eksentrik, Frederick Loren, yang bersama istrinya Annabelle, mengundang lima orang ke rumah untuk pesta \"rumah berhantu\". Siapa pun yang tinggal di rumah itu selama satu malam akan mendapat $10.000. Saat malam semakin larut, para tamu terjebak di dalam rumah dengan berbagai macam teror."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/House_on_Haunted_Hill",
+  "poster": "/posters/house-on-haunted-hill.webp",
+  "backdrop": "/stills/house-on-haunted-hill.webp",
+  "duration": 4483,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/The_House_On_Haunted_Hill/The_House_On_Haunted_Hill.mp4",
+    "height": 480,
+    "duration": 4483,
+    "page": "https://archive.org/details/The_House_On_Haunted_Hill",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/The_House_On_Haunted_Hill/The_House_On_Haunted_Hill_512kb.mp4",
+    "height": 240,
+    "duration": 4483,
+    "page": "https://archive.org/details/The_House_On_Haunted_Hill",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill.mp4",
+    "height": 480,
+    "duration": 4483,
+    "page": "https://archive.org/details/house_on_haunted_hill_ipod",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill_512kb.mp4",
+    "height": 240,
+    "duration": 4483,
+    "page": "https://archive.org/details/house_on_haunted_hill_ipod",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English (auto)",
+    "url": "/subs/house-on-haunted-hill.en.srt"
+   }
+  ]
+ },
+ {
+  "id": "carnival-of-souls",
+  "title": "Carnival of Souls",
+  "year": 1962,
+  "genres": [
+   "Horror"
+  ],
+  "overview": {
+   "en": "Carnival of Souls is a 1962 American neo-noir psychological horror film produced and directed by Herk Harvey. The screenplay was written by John Clifford, and the film stars Candace Hilligoss. Its plot follows Mary Henry, a young woman whose life is disturbed after a car accident. She relocates to a new city, where she finds herself unable to assimilate with the locals, and becomes drawn to the pavilion of an abandoned carnival. Harvey appears in the film as a ghoulish stranger who stalks her throughout.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Carnival_of_Souls",
+  "poster": "/posters/carnival-of-souls.webp",
+  "backdrop": "/stills/carnival-of-souls.webp",
+  "duration": 4658,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/CarnivalOfSoulsVideoQualityUpgrade/CarnivalOfSoulsVideoUpgrade.mp4",
+    "height": 480,
+    "duration": 4658,
+    "page": "https://archive.org/details/CarnivalOfSoulsVideoQualityUpgrade",
+    "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4",
+    "height": 480,
+    "duration": 4980,
+    "page": "https://archive.org/details/CarnivalofSouls",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls_512kb.mp4",
+    "height": 240,
+    "duration": 4980,
+    "page": "https://archive.org/details/CarnivalofSouls",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English (auto)",
+    "url": "/subs/carnival-of-souls.en.srt"
+   }
+  ]
+ },
+ {
+  "id": "the-last-man-on-earth",
+  "title": "The Last Man on Earth",
+  "year": 1964,
+  "genres": [
+   "Horror",
+   "Science Fiction"
+  ],
+  "overview": {
+   "en": "The Last Man on Earth (Italian: L'ultimo uomo della Terra) is a 1964 post-apocalyptic science fiction horror film directed by Sidney Salkow and Ubaldo Ragona, based on the 1954 novel I Am Legend by Richard Matheson. It stars Vincent Price and Franca Bettoia, and was produced by Robert L. Lippert. The screenplay was written in part by Matheson, but he was dissatisfied with the result and chose to be credited under the alias \"Logan Swanson\".",
+   "id": "The Last Man on Earth (judul dalam bahasa Italia: L'Ultimo uomo della Terra) adalah film sains fiksi horor Italia tahun 1964 berdasarkan novel buatan Richard Matheson, I Am Legend. Film ini disutradai oleh Ubaldo Ragona dan Sidney Salkow, dan dibintangi oleh Vincent Price. Naskah film ini ditulis oleh Matheson. William Leicester, Furio M. Monetti, dan Ubaldo Ragona adalah penulis lainnya. Film ini ditayangkan di Italia, dan nantinya dirilis di Amerika Serikat oleh American International Pictures."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/The_Last_Man_on_Earth_(1964_film)",
+  "poster": "/posters/the-last-man-on-earth.webp",
+  "backdrop": "/stills/the-last-man-on-earth.webp",
+  "duration": 5207,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/TheLastManOnEarthHD/The%20Last%20Man%20on%20Earth%20HD.mp4",
+    "height": 720,
+    "duration": 5207,
+    "page": "https://archive.org/details/TheLastManOnEarthHD",
+    "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/TheLastManOnEarth_72/the_last_man_on_earth.mp4",
+    "height": 480,
+    "duration": 5190,
+    "page": "https://archive.org/details/TheLastManOnEarth_72",
+    "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "the-little-shop-of-horrors",
+  "title": "The Little Shop of Horrors",
+  "year": 1960,
+  "genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "overview": {
+   "en": "The Little Shop of Horrors is a 1960 American comedy horror film directed and produced by Roger Corman, from a screenplay by Charles B. Griffith. The film is a farce about a florist's assistant who cultivates a plant that feeds on human blood. It stars Jonathan Haze, Jackie Joseph, Mel Welles, and Dick Miller, who had all worked for Corman on previous films. Produced under the title The Passionate People Eater, the film employs an original style of humor, combining dark comedy with farce and incorporating Jewish humor and elements of spoof.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors",
+  "poster": "/posters/the-little-shop-of-horrors.webp",
+  "backdrop": "/stills/the-little-shop-of-horrors.webp",
+  "duration": 4288,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/TheLittleShopOfHorrors1960_765/TheLittleShopOfHorrors1960.mp4",
+    "height": 480,
+    "duration": 4288,
+    "page": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
+    "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/The_Little_Shop_of_Horrors.mpeg/The_Little_Shop_of_Horrors.mp4",
+    "height": 480,
+    "duration": 4351,
+    "page": "https://archive.org/details/The_Little_Shop_of_Horrors.mpeg",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/The_Little_Shop_of_Horrors.mpeg/The_Little_Shop_of_Horrors_512kb.mp4",
+    "height": 240,
+    "duration": 4351,
+    "page": "https://archive.org/details/The_Little_Shop_of_Horrors.mpeg",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "detour",
+  "title": "Detour",
+  "year": 1945,
+  "genres": [
+   "Crime"
+  ],
+  "overview": {
+   "en": "Detour is a 1945 American independent road film noir directed by Edgar G. Ulmer and starring Tom Neal and Ann Savage. The screenplay was adapted by Martin Goldsmith and an uncredited Martin Mooney from Goldsmith's 1939 novel of the same title, and released by the Producers Releasing Corporation, one of the so-called Poverty Row film studios in mid-20th-century Hollywood.",
+   "id": "Detour adalah sebuah film noir Amerika 1945 yang disutradarai oleh Edgar G. Ulmer dan dibintangi oleh Tom Neal dan Ann Savage. Film tersebut diadaptasi oleh Martin Goldsmith dan Martin Mooney (tak disebutkan) dari novel eponim tahun 1939 karya Goldsmith dan dirilis oleh Producers Releasing Corporation (PRC)."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Detour_(1945_film)",
+  "poster": "/posters/detour.webp",
+  "backdrop": "/stills/detour.webp",
+  "duration": 4058,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Detour/Detour.mp4",
+    "height": 480,
+    "duration": 4058,
+    "page": "https://archive.org/details/Detour",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Detour/Detour_512kb.mp4",
+    "height": 240,
+    "duration": 4058,
+    "page": "https://archive.org/details/Detour",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/Detour_66/DetourPresentedByMoviePowder.mp4",
+    "height": 480,
+    "duration": 4058,
+    "page": "https://archive.org/details/Detour_66",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/Detour_66/DetourPresentedByMoviePowder_512kb.mp4",
+    "height": 240,
+    "duration": 4058,
+    "page": "https://archive.org/details/Detour_66",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English (auto)",
+    "url": "/subs/detour.en.srt"
+   }
+  ]
+ },
+ {
+  "id": "scarlet-street",
+  "title": "Scarlet Street",
+  "year": 1945,
+  "genres": [
+   "Crime"
+  ],
+  "overview": {
+   "en": "Scarlet Street is a 1945 American film noir directed by Fritz Lang. The screenplay concerns two criminals who take advantage of a middle-aged painter in order to steal his artwork. The film is based on the French novel La Chienne (literally The Bitch) by Georges de La Fouchardière, which had been previously dramatized on stage by André Mouëzy-Éon, and cinematically as La Chienne (1931) by director Jean Renoir.",
+   "id": "Scarlet Street adalah sebuah film tragedi Amerika Serikat tahun 1945 garapan Fritz Lang. Film tersebut berdasarkan pada novel Prancis La Chienne (artinya The Bitch) karya Georges de La Fouchardière, yang sebelumnya didramatisasi pada sandiwara karya André Mouëzy-Éon, dan secara sinematik dengan judul La Chienne (1931) karya sutradara Jean Renoir."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Scarlet_Street",
+  "poster": "/posters/scarlet-street.webp",
+  "backdrop": "/stills/scarlet-street.webp",
+  "duration": 6143,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/Scarlet.Street.194517/ScarletStreet1945.mp4",
+    "height": 480,
+    "duration": 6143,
+    "page": "https://archive.org/details/Scarlet.Street.194517",
+    "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/ScarletStreet/Scarlet_Street.mp4",
+    "height": 480,
+    "duration": 6086,
+    "page": "https://archive.org/details/ScarletStreet",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/ScarletStreet/Scarlet_Street_512kb.mp4",
+    "height": 240,
+    "duration": 6086,
+    "page": "https://archive.org/details/ScarletStreet",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English (auto)",
+    "url": "/subs/scarlet-street.en.srt"
+   }
+  ]
+ },
+ {
+  "id": "the-stranger",
+  "title": "The Stranger",
+  "year": 1946,
+  "genres": [
+   "Crime",
+   "Mystery"
+  ],
+  "overview": {
+   "en": "The Stranger is a 1946 American thriller film noir directed and (although uncredited) co-written by Orson Welles, starring himself along with Edward G. Robinson and Loretta Young. Welles's third completed feature film as director and his first film noir, it centers on war crimes investigator Wilson tracking high-ranking Nazi fugitive Franz Kindler to a Connecticut town. It was the first Hollywood film to incorporate actual documentary footage of the Holocaust.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/The_Stranger_(1946_film)",
+  "poster": "/posters/the-stranger.webp",
+  "backdrop": "/stills/the-stranger.webp",
+  "duration": 5698,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/TheStranger720p/TheStranger720p.mp4",
+    "height": 480,
+    "duration": 5698,
+    "page": "https://archive.org/details/TheStranger720p",
+    "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/TheStranger_0/The_Stranger.mp4",
+    "height": 480,
+    "duration": 5473,
+    "page": "https://archive.org/details/TheStranger_0",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 2",
+    "type": "mp4",
+    "url": "https://archive.org/download/TheStranger_0/The_Stranger_512kb.mp4",
+    "height": 240,
+    "duration": 5473,
+    "page": "https://archive.org/details/TheStranger_0",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": [
+   {
+    "lang": "en",
+    "label": "English (auto)",
+    "url": "/subs/the-stranger.en.srt"
+   }
+  ]
+ },
+ {
+  "id": "my-man-godfrey",
+  "title": "My Man Godfrey",
+  "year": 1936,
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "overview": {
+   "en": "My Man Godfrey is a 1936 American screwball comedy film directed by Gregory La Cava and starring William Powell and Carole Lombard, who had been briefly married years before appearing together in the film. The screenplay for My Man Godfrey was written by Morrie Ryskind and Eric S. Hatch, with uncredited contributions by La Cava, based on Hatch's 1935 novel, 1101 Park Avenue. The story concerns a socialite who hires a derelict to be her family's butler, and then falls in love with him.",
+   "id": "My Man Godfrey adalah sebuah film komedi screwball Amerika tahun 1936 sutradaraan Gregory La Cava. Naskahnya ditulis oleh Morrie Ryskind, dengan kontribusi yang tak disebutkan dari La Cava, berdasarkan pada 1101 Park Avenue, sebuah novel pendek karya Eric Hatch. Film tersebut dibintangi oleh William Powell dan Carole Lombard. Powell and Lombard had been briefly married years earlier."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/My_Man_Godfrey",
+  "poster": "/posters/my-man-godfrey.webp",
+  "backdrop": "/stills/my-man-godfrey.webp",
+  "duration": 5687,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/MyManGodfrey1936/MyManGodfrey1936.mp4",
+    "height": 480,
+    "duration": 5687,
+    "page": "https://archive.org/details/MyManGodfrey1936",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/MyManGodfrey1936/MyManGodfrey1936_512kb.mp4",
+    "height": 240,
+    "duration": 5687,
+    "page": "https://archive.org/details/MyManGodfrey1936",
+    "licence": "http://creativecommons.org/licenses/publicdomain/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "a-trip-to-the-moon",
+  "title": "A Trip to the Moon",
+  "year": 1902,
+  "genres": [
+   "Science Fiction",
+   "Silent"
+  ],
+  "overview": {
+   "en": "A Trip to the Moon (French: Le Voyage dans la Lune [lə vwajaʒ dɑ̃ la lyn], transl. \"The Journey into the Moon\") is a 1902 French science-fiction adventure trick film written, directed and produced by Georges Méliès. Inspired by the Jules Verne novel From the Earth to the Moon (1865) and its sequel Around the Moon (1870), the film follows a group of astronomers who travel to the Moon in a cannon-propelled capsule, explore the Moon's surface, escape from an underground group of Selenites (lunar inhabitants), and return to Earth with a captive Selenite.",
+   "id": "Le Voyage dans la Lune (bahasa Indonesia: [Sebuah Perjalanan Ke Bulan] Galat: {{Lang}}: text has italic markup (bantuan)) adalah sebuah film bisu 1902 berbahasa Prancis yang disutradarai Georges Méliès. Terinspirasi dari berbagai sumber, termasuk novel Jules Verne From the Earth to the Moon dan Around the Moon, film ini menceritakan sekelompok astronom yang pergi ke Bulan dalam kapsul yang ditembakkan dari meriam, menjelajahi permukaan Bulan, melarikan diri dari sekelompok Selenite (penghuni bulan), dan kembali ke Bumi membawa satu Selenite tawanan."
+  },
+  "wiki": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon",
+  "poster": "/posters/a-trip-to-the-moon.webp",
+  "backdrop": "/stills/a-trip-to-the-moon.webp",
+  "duration": 678,
+  "sources": [
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/ATripToTheMoon20Fps/TripToTheMoon20Fps.mp4",
+    "height": 480,
+    "duration": 678,
+    "page": "https://archive.org/details/ATripToTheMoon20Fps",
+    "licence": "http://creativecommons.org/licenses/by/3.0/"
+   },
+   {
+    "label": "Archive 1",
+    "type": "mp4",
+    "url": "https://archive.org/download/ATripToTheMoon20Fps/TripToTheMoon20Fps_512kb.mp4",
+    "height": 240,
+    "duration": 678,
+    "page": "https://archive.org/details/ATripToTheMoon20Fps",
+    "licence": "http://creativecommons.org/licenses/by/3.0/"
+   }
+  ],
+  "subtitles": []
+ },
+ {
+  "id": "caminandes",
+  "title": "Caminandes",
+  "year": 2013,
+  "genres": [
+   "Animation",
+   "Comedy"
+  ],
+  "by": "Blender Foundation",
+  "overview": {
+   "en": "Caminandes is an independently produced series of animated short films created by Pablo Vazquez (was born in Río Gallegos, Santa Cruz Province, Argentina), produced and released by the Blender Foundation.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Caminandes",
+  "poster": "/posters/caminandes.webp",
+  "backdrop": "/stills/caminandes.webp",
+  "episodes": [
+   {
+    "title": "Llama Drama",
+    "duration": 90,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4",
+      "height": 1080,
+      "duration": 90,
+      "page": "https://archive.org/details/Caminandes1LlamaDrama",
+      "licence": "http://creativecommons.org/licenses/by/3.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "Gran Dillama",
+    "duration": 146,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4",
+      "height": 1080,
+      "duration": 146,
+      "page": "https://archive.org/details/Caminandes2GranDillama",
+      "licence": "http://creativecommons.org/licenses/by/3.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "Llamigos",
+    "duration": 150,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4",
+      "height": 1080,
+      "duration": 150,
+      "page": "https://archive.org/details/CaminandesLlamigos",
+      "licence": "http://creativecommons.org/licenses/by/3.0/"
+     }
+    ],
+    "subtitles": []
+   }
+  ]
+ },
+ {
+  "id": "superman-1941",
+  "title": "Superman (Fleischer cartoons)",
+  "year": 1941,
+  "genres": [
+   "Animation",
+   "Action"
+  ],
+  "overview": {
+   "en": "Superman is a series of seventeen American animated superhero short films released in Technicolor by Paramount Pictures and based upon the comic book character Superman, making them his first animated appearance.",
+   "id": ""
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Superman_(1940s_animated_film_series)",
+  "poster": "/posters/superman-1941.webp",
+  "backdrop": "/stills/superman-1941.webp",
+  "episodes": [
+   {
+    "title": "Superman",
+    "duration": 621,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Superman_cartoons/superman_(1941).mp4",
+      "height": 478,
+      "duration": 621,
+      "page": "https://archive.org/details/Superman_cartoons",
+      "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "The Mechanical Monsters",
+    "duration": 611,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Superman_cartoons/Superman_Mechanical-Monsters.mp4",
+      "height": 480,
+      "duration": 611,
+      "page": "https://archive.org/details/Superman_cartoons",
+      "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "Billion Dollar Limited",
+    "duration": 505,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Superman_cartoons/superman-billion_dollar_limited.mp4",
+      "height": 480,
+      "duration": 505,
+      "page": "https://archive.org/details/Superman_cartoons",
+      "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "The Arctic Giant",
+    "duration": 508,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Superman_cartoons/The_Arctic_Giant_(1942).mp4",
+      "height": 480,
+      "duration": 508,
+      "page": "https://archive.org/details/Superman_cartoons",
+      "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "The Bulleteers",
+    "duration": 475,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Superman_cartoons/The_Bulleteers_(1942).mp4",
+      "height": 480,
+      "duration": 475,
+      "page": "https://archive.org/details/Superman_cartoons",
+      "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "The Magnetic Telescope",
+    "duration": 460,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Superman_cartoons/The_Magnetic_Telescope_(1942).mp4",
+      "height": 240,
+      "duration": 460,
+      "page": "https://archive.org/details/Superman_cartoons",
+      "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "Electric Earthquake",
+    "duration": 523,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Superman_cartoons/superman_electric_earthquake.mp4",
+      "height": 360,
+      "duration": 523,
+      "page": "https://archive.org/details/Superman_cartoons",
+      "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    ],
+    "subtitles": []
+   },
+   {
+    "title": "Volcano",
+    "duration": 466,
+    "sources": [
+     {
+      "label": "Archive 1",
+      "type": "mp4",
+      "url": "https://archive.org/download/Superman_cartoons/Volcano_(1942).mp4",
+      "height": 480,
+      "duration": 466,
+      "page": "https://archive.org/details/Superman_cartoons",
+      "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    ],
+    "subtitles": []
+   }
+  ]
+ }
+]

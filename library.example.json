@@ -1,0 +1,17 @@
+{
+  "movie:550": {
+    "sources": [
+      { "label": "Home server", "url": "/media/my-film.mp4", "height": 1080 },
+      { "label": "Stream", "url": "https://example.com/my-film/master.m3u8", "cors": true }
+    ],
+    "subtitles": [{ "lang": "id", "label": "Indonesia", "url": "/media/my-film.id.srt" }]
+  },
+  "tv:1399": {
+    "episodes": {
+      "1x1": {
+        "sources": [{ "label": "Home server", "url": "/media/my-series/s01e01.mp4" }],
+        "segments": [{ "kind": "intro", "start": 12, "end": 102 }]
+      }
+    }
+  }
+}
