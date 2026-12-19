@@ -1,11 +1,11 @@
 // The whole HTTP API. createApi() returns a plain (req, res) handler, so the
 // same code runs inside the Vite dev server and in production.
-import { readFileSync } from 'node:fs';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import type { Card, Home, Kind, Lang, Page, Playback, Rail, Title } from '../shared/types.ts';
 import { KINDS } from '../shared/types.ts';
 import { AniList, ANIME_CATEGORIES, ANIME_GENRES } from './anilist.ts';
 import { Cache, type Ttl } from './cache.ts';
+import catalog from './data/catalog.json' with { type: 'json' };
 import { DEFAULT_EMBED, embedSource, type EmbedOptions } from './embed.ts';
 import { FreeCatalog, type FreeTitle } from './free.ts';
 import { Library } from './library.ts';
@@ -64,7 +64,7 @@ export function createApi(options: ApiOptions) {
   const anilist = new AniList(options.anilistUrl);
   // With the embed player on, every film, series and anime can be watched.
   const canPlay = (c: Card): Card => (embed && c.kind !== 'free' && !c.playable ? { ...c, playable: true } : c);
-  const free = new FreeCatalog(options.catalog ?? (JSON.parse(readFileSync(new URL('./data/catalog.json', import.meta.url), 'utf8')) as FreeTitle[]));
+  const free = new FreeCatalog(options.catalog ?? (catalog as unknown as FreeTitle[]));
   const library = new Library(options.libraryPath);
 
   async function cached<T>(key: string, ttl: Ttl<T>, load: () => Promise<T>): Promise<Reply> {

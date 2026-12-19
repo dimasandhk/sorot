@@ -20,6 +20,12 @@ npm start          # http://localhost:4173
 
 `npm test` runs the tests. `npm run typecheck` checks the types.
 
+## Deploy on Vercel
+
+The repo deploys as one Vercel project. `vercel.json` serves the app for every non-API path, so deep links such as `/movie` and `/title/movie/1396` work on reload, and rewrites `/api/*` to the Vercel Function in `api/index.ts`. Add the variables you use in `.env` (`VITE_APP_PASSWORD_*`, `TMDB_API_KEY`, `TMDB_PROXY_URL`) to the project's environment variables, then deploy with `vercel --prod` or connect the Git repository.
+
+Changing a `VITE_*` variable (such as the password) requires a new deployment because Vite inlines them at build time.
+
 ## Film data, key and proxy
 
 Nothing needs to be configured. Without a key, film and series lookups go through a public TMDB proxy (`https://layarku-nine.vercel.app/api/tmdb`), so the trending, popular and top-rated rows are filled automatically. Set `TMDB_PROXY_URL` in `.env` to point at your own copy, or leave it empty to turn the proxy off.
@@ -98,6 +104,7 @@ Events: `ready`, `play`, `pause`, `seeked`, `timeupdate`, `ended`, `sourcefailed
 
 ```
 server/    API, cache, rate limit, TMDB and AniList clients, file serving
+api/       Vercel Function that serves the /api routes in a Vercel deployment
 shared/    types used on both sides
 src/       the app: pages, components, player, saved data
 scripts/   builds server/data/catalog.json (npm run catalog)
