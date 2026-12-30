@@ -120,6 +120,32 @@ test('embed templates: valid values only', () => {
   assert.equal(embedSource('tv', '42', { season: 3, episode: 9 }, { name: 'X', templates: { tv: 'https://p.test/t/{id}/{season}/{episode}' } })?.url, 'https://p.test/t/42/3/9');
   assert.equal(embedSource('anime', '42', {}, { name: 'X', templates: {} }), undefined);
 });
+test('embed pages are proxied on our origin and skip the provider ad script', async () => {
+  const upstream = await listen((req, res) => {
+    const url = new URL(req.url!, 'http://x');
+    if (url.pathname === '/movie/7') return void res.writeHead(200, { 'content-type': 'text/html' }).end('<html><head><title>V</title></head><body>ok</body></html>');
+    res.writeHead(404).end();
+  });
+  const handler = createApi({
+    libraryPath: join(dir, 'library.json'), catalog, limiter: new RateLimiter(1000, 1000),
+    embed: { name: 'X', templates: { movie: `${upstream}/movie/{id}` } },
+  });
+  const root = await listen((q, r) => void handler(q, r));
+  const page = await fetch(`${root}/api/embed?url=${encodeURIComponent(`${upstream}/movie/7`)}`);
+  const html = await page.text();
+  assert.equal(page.status, 200);
+  assert.match(page.headers.get('content-type') ?? '', /text\/html/);
+  assert.ok(html.includes(`<base href="${upstream}/"><script>`));
+  assert.ok(html.includes('adpfton') && html.includes('vidy\\.js'));
+  assert.ok(!html.includes('sandbox='));
+  const bad = await fetch(`${root}/api/embed?url=${encodeURIComponent('http://example.invalid/movie/7')}`);
+  assert.equal(bad.status, 400);
+  const request = await fetch(`${root}/api/embed/request?url=${encodeURIComponent(`${upstream}/movie/7`)}&ref=${encodeURIComponent(upstream)}`);
+  assert.equal(request.status, 200);
+  assert.ok((await request.text()).includes('ok'));
+  const privateUrl = await fetch(`${root}/api/embed/request?url=${encodeURIComponent('http://127.0.0.1/x')}&ref=${encodeURIComponent(upstream)}`);
+  assert.equal(privateUrl.status, 400);
+});
 test('missing Indonesian text falls back to English', async () => {
   const { json } = await get(`${withKey}/title/movie/1?lang=id`);
   assert.equal(json.overview, 'English text');

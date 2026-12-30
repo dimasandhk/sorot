@@ -7,6 +7,7 @@ import { AniList, ANIME_CATEGORIES, ANIME_GENRES } from './anilist.ts';
 import { Cache, type Ttl } from './cache.ts';
 import catalog from './data/catalog.json' with { type: 'json' };
 import { DEFAULT_EMBED, embedSource, type EmbedOptions } from './embed.ts';
+import { embedProxyOrigins, fetchEmbedPage, injectEmbed, isAllowedEmbedUrl, isProxyableUrl } from './embedProxy.ts';
 import { FreeCatalog, type FreeTitle } from './free.ts';
 import { Library } from './library.ts';
 import { RateLimiter } from './ratelimit.ts';
@@ -61,6 +62,7 @@ export function createApi(options: ApiOptions) {
   const limiter = options.limiter ?? new RateLimiter();
   const tmdb = new Tmdb({ key: options.tmdbKey ?? '', base: options.tmdbBase, proxy: options.tmdbProxy, region: options.region });
   const embed = options.embed === undefined ? DEFAULT_EMBED : options.embed;
+  const embedOrigins = embedProxyOrigins(embed);
   const anilist = new AniList(options.anilistUrl);
   // With the embed player on, every film, series and anime can be watched.
   const canPlay = (c: Card): Card => (embed && c.kind !== 'free' && !c.playable ? { ...c, playable: true } : c);
@@ -204,12 +206,60 @@ export function createApi(options: ApiOptions) {
       return true;
     };
     try {
-      if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, { error: 'method_not_allowed' }, { allow: 'GET, HEAD' });
+      const method = (req.method ?? 'GET').toUpperCase();
       const forwarded = options.trustProxy ? String(req.headers['x-forwarded-for'] ?? '').split(',').pop()?.trim() : '';
       const wait = limiter.take(forwarded || req.socket.remoteAddress || 'unknown');
       if (wait) return send(429, { error: 'too_many_requests' }, { 'retry-after': String(wait) });
       let parts: string[];
       try { parts = url.pathname.slice(5).split('/').filter(Boolean).map(decodeURIComponent); } catch { return send(400, { error: 'bad_request' }); }
+      if (parts.length === 2 && parts[0] === 'embed' && parts[1] === 'request') {
+        if (method !== 'GET' && method !== 'HEAD' && method !== 'POST') return send(405, { error: 'method_not_allowed' }, { allow: 'GET, HEAD, POST' });
+        const target = url.searchParams.get('url') ?? '';
+        const ref = url.searchParams.get('ref') ?? '';
+        if (!(isProxyableUrl(target) || isAllowedEmbedUrl(target, embedOrigins)) || !isAllowedEmbedUrl(ref, embedOrigins)) return send(400, { error: 'bad_request', message: 'Invalid embed request' });
+        const headers: Record<string, string> = {
+          accept: String(req.headers.accept || '*/*'),
+          referer: `${ref.replace(/\/+$/, '')}/`,
+          'user-agent': String(req.headers['user-agent'] || 'Mozilla/5.0'),
+        };
+        if (typeof req.headers.range === 'string') headers.range = req.headers.range;
+        if (typeof req.headers['content-type'] === 'string') headers['content-type'] = req.headers['content-type'];
+        const init: RequestInit = { method, redirect: 'follow', headers, signal: AbortSignal.timeout(20_000) };
+        if (method === 'POST') {
+          const chunks: Buffer[] = [];
+          for await (const chunk of req) chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
+          init.body = new Uint8Array(Buffer.concat(chunks));
+        }
+        let upstream: Response;
+        try {
+          upstream = await fetch(target, init);
+        } catch {
+          return send(504, { error: 'upstream_unreachable', message: 'Embed provider did not respond' });
+        }
+        const body = Buffer.from(await upstream.arrayBuffer());
+        const extra: Record<string, string> = {};
+        for (const h of ['accept-ranges', 'content-range', 'etag', 'last-modified']) {
+          const v = upstream.headers.get(h);
+          if (v) extra[h] = v;
+        }
+        res.writeHead(upstream.status, {
+          'content-type': upstream.headers.get('content-type') ?? 'application/octet-stream',
+          'cache-control': upstream.headers.get('cache-control') ?? 'no-store',
+          'x-content-type-options': 'nosniff',
+          ...extra,
+        });
+        res.end(req.method === 'HEAD' ? undefined : body);
+        return true;
+      }
+      if (parts.length === 1 && parts[0] === 'embed') {
+        const target = url.searchParams.get('url') ?? '';
+        if (!isAllowedEmbedUrl(target, embedOrigins)) return send(400, { error: 'bad_request', message: 'Invalid embed url' });
+        const page = await fetchEmbedPage(target);
+        res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff' });
+        res.end(req.method === 'HEAD' ? undefined : injectEmbed(page.html, page.origin));
+        return true;
+      }
+      if (method !== 'GET' && method !== 'HEAD') return send(405, { error: 'method_not_allowed' }, { allow: 'GET, HEAD' });
       const reply = await route(parts, url.searchParams);
       return send(200, reply.body, { 'cache-control': reply.maxAge ? `public, max-age=${reply.maxAge}` : 'no-store', ...(reply.state ? { 'x-cache': reply.state } : {}) });
     } catch (e) {
