@@ -55,7 +55,7 @@ Wrong passwords are rate-limited in the browser (a small built-in fail2ban, `src
 ## Playback
 
 - Your `library.json` videos and the free public-domain films play in the built-in player.
-- Other films, series and anime play in the provider's iframe (Vidy by default), with the same resume, history and auto-next handling. Set `EMBED_PLAYER=off` to turn it off, or replace the templates with `EMBED_TV_URL`, `EMBED_MOVIE_URL` and `EMBED_ANIME_URL`.
+- Other films, series and anime play in the provider's iframe (Vidy by default), with the same resume, history and auto-next handling. Set `EMBED_PLAYER=off` to turn it off, or replace the templates with `EMBED_TV_URL`, `EMBED_MOVIE_URL` and `EMBED_ANIME_URL`. The iframe is sandboxed without popups or top-level navigation, so the provider's click-through ads cannot take the viewer to another site.
 
 These titles come from third-party players and may not be licensed in your country.
 

@@ -231,7 +231,9 @@ function EmbedStage({ embed, title, subtitle, next, onBack, onProgress, onEvent,
           {extra}
         </header>
       )}
+      {/* No allow-popups or allow-top-navigation: Vidy's ad script opens a tab on the first click. */}
       <iframe ref={iframe} src={embed.url} title={subtitle ? `${title} - ${subtitle}` : title}
+        sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"
         allow="autoplay *; encrypted-media; fullscreen; picture-in-picture *" allowFullScreen
         referrerPolicy="strict-origin-when-cross-origin" onLoad={() => emit('ready')} />
     </div>
