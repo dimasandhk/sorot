@@ -5,10 +5,10 @@
 export type GateEnv = Record<string, string | undefined>;
 
 export interface GateConfig {
-  /** Hex salt, 8 to 32 bytes. */
+  /** Hex salt, 8 to 32 bytes, shared by every password. */
   salt: string;
-  /** Base64url PBKDF2-HMAC-SHA256 hash of the password (32 bytes = 43 characters). */
-  hash: string;
+  /** Base64url PBKDF2-HMAC-SHA256 hashes (32 bytes = 43 characters); any of them unlocks. */
+  hashes: string[];
   iterations: number;
 }
 
@@ -29,13 +29,16 @@ function base64url(bytes: Uint8Array): string {
   return btoa(raw).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 
-/** Reads VITE_APP_PASSWORD_HASH, _SALT and _ITERATIONS. Null when no gate is set. */
+/**
+ * Reads VITE_APP_PASSWORD_HASH, _SALT and _ITERATIONS. HASH may hold several
+ * comma-separated hashes, one per accepted password. Null when no gate is set.
+ */
 export function gateConfig(env: GateEnv | undefined): GateConfig | null {
   const salt = env?.VITE_APP_PASSWORD_SALT?.trim() ?? '';
-  const hash = env?.VITE_APP_PASSWORD_HASH?.trim() ?? '';
-  if (!hexToBytes(salt) || !/^[A-Za-z0-9_-]{43}$/.test(hash)) return null;
+  const hashes = (env?.VITE_APP_PASSWORD_HASH ?? '').split(',').map((h) => h.trim()).filter(Boolean);
+  if (!hexToBytes(salt) || !hashes.length || !hashes.every((h) => /^[A-Za-z0-9_-]{43}$/.test(h))) return null;
   const n = Number(env?.VITE_APP_PASSWORD_ITERATIONS);
-  return { salt, hash, iterations: Number.isInteger(n) && n >= 10_000 && n <= 10_000_000 ? n : DEFAULT_ITERATIONS };
+  return { salt, hashes, iterations: Number.isInteger(n) && n >= 10_000 && n <= 10_000_000 ? n : DEFAULT_ITERATIONS };
 }
 
 export async function deriveHash(password: string, saltHex: string, iterations: number): Promise<string> {
@@ -56,7 +59,10 @@ function same(a: string, b: string): boolean {
 export async function checkPassword(password: string, cfg: GateConfig): Promise<boolean> {
   if (!password) return false;
   try {
-    return same(await deriveHash(password, cfg.salt, cfg.iterations), cfg.hash);
+    const derived = await deriveHash(password, cfg.salt, cfg.iterations);
+    let ok = false;
+    for (const hash of cfg.hashes) ok = same(derived, hash) || ok;
+    return ok;
   } catch {
     return false;
   }

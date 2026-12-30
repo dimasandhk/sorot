@@ -43,10 +43,10 @@ The key stays on the server. The browser only talks to `/api`.
 To put a password screen in front of the app:
 
 ```
-npm run gate -- "your long password"
+npm run gate -- "your long password" ["a second password" ...]
 ```
 
-Copy the three printed lines into `.env` (or the Vercel project's build environment variables) and rebuild or redeploy. Vite inlines them at build time, so changing the password means rebuilding. Leaving the variables empty turns the gate off.
+Pass as many passwords as you like: `VITE_APP_PASSWORD_HASH` holds a comma-separated list of hashes sharing one salt, and any listed password unlocks the site. Copy the three printed lines into `.env` (or the Vercel project's build environment variables) and rebuild or redeploy. Vite inlines them at build time, so changing the passwords means rebuilding. Leaving the variables empty turns the gate off.
 
 The password itself is never stored: the browser derives a PBKDF2 hash and compares it with `VITE_APP_PASSWORD_HASH`. This is a casual UI lock, not real security. The JS bundles and `/api` routes remain public, and the unlock flag in `sessionStorage`/`localStorage` can be set by hand. Use a long password, and use server-side protection if the content needs real privacy.
 

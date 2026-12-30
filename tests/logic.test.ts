@@ -77,26 +77,32 @@ test('failover: tries each source once and skips recent failures', () => {
   assert.equal(firstSource(all, skip), 'a');
   assert.equal(firstSource([], skip), null);
 });
-test('gate: only the right password matches the stored hash', async () => {
+test('gate: any listed password matches, others do not', async () => {
   const salt = '00112233445566778899aabbccddeeff';
   const hash = await deriveHash('correct horse battery', salt, 10_000);
+  const second = await deriveHash('staple second password', salt, 10_000);
   assert.match(hash, /^[A-Za-z0-9_-]{43}$/);
-  const cfg = { salt, hash, iterations: 10_000 };
+  assert.notEqual(hash, second);
+  const cfg = { salt, hashes: [hash, second], iterations: 10_000 };
   assert.equal(await checkPassword('correct horse battery', cfg), true);
+  assert.equal(await checkPassword('staple second password', cfg), true);
   assert.equal(await checkPassword('correct horse batter', cfg), false);
   assert.equal(await checkPassword('', cfg), false);
   assert.equal(await deriveHash('correct horse battery', salt, 10_000), hash, 'same input, same hash');
   assert.equal(await deriveHash('correct horse battery', 'ff'.repeat(16), 10_000) === hash, false, 'salt changes the hash');
 });
-test('gate: config needs a valid salt and hash, otherwise the gate is off', () => {
+test('gate: config needs a valid salt and hashes, otherwise the gate is off', () => {
   const salt = '00112233445566778899aabbccddeeff';
   const hash = 'A'.repeat(43);
-  assert.deepEqual(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: hash }), { salt, hash, iterations: DEFAULT_ITERATIONS });
+  const other = 'B'.repeat(43);
+  assert.deepEqual(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: hash }), { salt, hashes: [hash], iterations: DEFAULT_ITERATIONS });
+  assert.deepEqual(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: `${hash}, ${other}` })?.hashes, [hash, other]);
   assert.equal(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: hash, VITE_APP_PASSWORD_ITERATIONS: '50000' })?.iterations, 50_000);
   assert.equal(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: hash, VITE_APP_PASSWORD_ITERATIONS: '10' })?.iterations, DEFAULT_ITERATIONS);
   assert.equal(gateConfig({}), null);
   assert.equal(gateConfig({ VITE_APP_PASSWORD_SALT: 'zz', VITE_APP_PASSWORD_HASH: hash }), null);
   assert.equal(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: 'short' }), null);
+  assert.equal(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: `${hash},broken` }), null, 'one bad hash turns the whole gate off');
   assert.equal(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: 'A'.repeat(44) + '!' }), null);
   assert.equal(hexToBytes('00ff'), null, 'too short');
   assert.deepEqual([...hexToBytes('00ff00ff00ff00ff')!], [0, 255, 0, 255, 0, 255, 0, 255]);
