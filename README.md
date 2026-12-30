@@ -50,6 +50,8 @@ Pass as many passwords as you like: `VITE_APP_PASSWORD_HASH` holds a comma-separ
 
 The password itself is never stored: the browser derives a PBKDF2 hash and compares it with `VITE_APP_PASSWORD_HASH`. This is a casual UI lock, not real security. The JS bundles and `/api` routes remain public, and the unlock flag in `sessionStorage`/`localStorage` can be set by hand. Use a long password, and use server-side protection if the content needs real privacy.
 
+Wrong passwords are rate-limited in the browser (a small built-in fail2ban, `src/lib/fail2ban.ts`): after 5 wrong tries within 10 minutes, the gate locks that browser for 10 minutes. The countdown survives reloads and new tabs through `localStorage`; clearing site data resets it. Tune the numbers in `FAIL2BAN` if needed.
+
 ## Playback
 
 - Your `library.json` videos and the free public-domain films play in the built-in player.

@@ -4,6 +4,7 @@ import type { Card, Source } from '../shared/types.ts';
 import { continueWatching, MAX_TITLES, record, resumeTime, type History } from '../src/lib/progress.ts';
 import { exportBackup, history, importBackup, list, parseHistory, parseSettings, toggleSaved } from '../src/lib/store.ts';
 import { parseCues } from '../src/player/cues.ts';
+import { attemptsLeft, banLeft, FAIL2BAN, isBanned, NO_BAN, recordFailure } from '../src/lib/fail2ban.ts';
 import { checkPassword, DEFAULT_ITERATIONS, deriveHash, gateConfig, hexToBytes } from '../src/lib/gate.ts';
 import { firstSource, LIMITS, nextSource, SkipList } from '../src/player/failover.ts';
 import { parseCommand } from '../src/player/messages.ts';
@@ -106,6 +107,37 @@ test('gate: config needs a valid salt and hashes, otherwise the gate is off', ()
   assert.equal(gateConfig({ VITE_APP_PASSWORD_SALT: salt, VITE_APP_PASSWORD_HASH: 'A'.repeat(44) + '!' }), null);
   assert.equal(hexToBytes('00ff'), null, 'too short');
   assert.deepEqual([...hexToBytes('00ff00ff00ff00ff')!], [0, 255, 0, 255, 0, 255, 0, 255]);
+});
+test('fail2ban: five wrong tries inside the window ban for ten minutes', () => {
+  const t0 = 1_000_000;
+  let s = { ...NO_BAN };
+  for (let i = 1; i <= 4; i++) {
+    s = recordFailure(s, t0 + i * 1000);
+    assert.equal(isBanned(s, t0 + i * 1000), false);
+    assert.equal(attemptsLeft(s, t0 + i * 1000), FAIL2BAN.maxAttempts - i, 'counts down each try');
+  }
+  s = recordFailure(s, t0 + 5000);
+  assert.equal(isBanned(s, t0 + 5000), true);
+  assert.equal(attemptsLeft(s, t0 + 5000), 0);
+  assert.equal(banLeft(s, t0 + 5000), FAIL2BAN.banMs);
+  assert.equal(recordFailure(s, t0 + 6000), s, 'tries while banned change nothing');
+  const end = t0 + 5000 + FAIL2BAN.banMs;
+  assert.equal(isBanned(s, end), false, 'ban expires');
+  assert.equal(banLeft(s, end - 1), 1);
+  const after = recordFailure(s, end + 1);
+  assert.deepEqual([after.failures, isBanned(after, end + 1)], [1, false], 'fresh count after the ban');
+});
+test('fail2ban: failures outside the window do not add up', () => {
+  const t0 = 2_000_000;
+  let s = { ...NO_BAN };
+  for (let i = 0; i < 4; i++) s = recordFailure(s, t0 + i * 1000);
+  assert.equal(attemptsLeft(s, t0 + FAIL2BAN.windowMs), FAIL2BAN.maxAttempts, 'old window no longer counts');
+  s = recordFailure(s, t0 + FAIL2BAN.windowMs + 1);
+  assert.deepEqual([s.failures, isBanned(s, t0 + FAIL2BAN.windowMs + 1)], [1, false]);
+  const strict = { maxAttempts: 2, windowMs: 1000, banMs: 5000 };
+  let c = recordFailure({ ...NO_BAN }, 10, strict);
+  c = recordFailure(c, 20, strict);
+  assert.deepEqual(c, { failures: 0, firstFailAt: 0, bannedUntil: 5020 });
 });
 test('messages: accepts known commands only', () => {
   assert.deepEqual(parseCommand({ target: 'sorot', action: 'seek', value: 90 }), { action: 'seek', value: 90 });

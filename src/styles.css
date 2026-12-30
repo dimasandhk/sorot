@@ -321,6 +321,7 @@ body:has(.gate) { padding-bottom: 0; }
 .gate-card p { color: var(--muted); }
 .gate-card .gate-pass input { width: 100%; min-height: 48px; padding: 8px 52px 8px 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); font-weight: 400; font-size: 1rem; }
 .gate-card .gate-pass input[aria-invalid='true'] { border-color: var(--bad); }
+.gate-card .gate-pass input:disabled { opacity: 0.6; cursor: not-allowed; }
 .gate-pass { position: relative; display: block; }
 .gate-pass .icon-btn { position: absolute; top: 2px; right: 2px; color: var(--muted); }
 .gate-card .gate-error { color: var(--bad); font-size: 0.9375rem; font-weight: 600; }
