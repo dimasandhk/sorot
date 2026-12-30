@@ -224,18 +224,18 @@ export function createApi(options: ApiOptions) {
         };
         if (typeof req.headers.range === 'string') headers.range = req.headers.range;
         if (typeof req.headers['content-type'] === 'string') headers['content-type'] = req.headers['content-type'];
-        const init: RequestInit = { method, redirect: 'follow', headers, signal: AbortSignal.timeout(20_000) };
+        const init: RequestInit = { method, redirect: 'follow', headers, signal: AbortSignal.timeout(12_000) };
         if (method === 'POST') {
           const chunks: Buffer[] = [];
           for await (const chunk of req) chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
           init.body = new Uint8Array(Buffer.concat(chunks));
         }
-        let upstream: Response;
-        try {
-          upstream = await fetch(target, init);
-        } catch {
-          return send(504, { error: 'upstream_unreachable', message: 'Embed provider did not respond' });
+        let upstream: Response | null = null;
+        for (let attempt = 0; attempt < 2 && !upstream; attempt++) {
+          if (attempt) await new Promise((resolve) => setTimeout(resolve, 250));
+          try { upstream = await fetch(target, init); } catch { /* retry once */ }
         }
+        if (!upstream) return send(504, { error: 'upstream_unreachable', message: 'Embed provider did not respond' });
         const body = Buffer.from(await upstream.arrayBuffer());
         const extra: Record<string, string> = {};
         for (const h of ['accept-ranges', 'content-range', 'etag', 'last-modified']) {
@@ -254,7 +254,18 @@ export function createApi(options: ApiOptions) {
       if (parts.length === 1 && parts[0] === 'embed') {
         const target = url.searchParams.get('url') ?? '';
         if (!isAllowedEmbedUrl(target, embedOrigins)) return send(400, { error: 'bad_request', message: 'Invalid embed url' });
-        const page = await fetchEmbedPage(target);
+        let page: Awaited<ReturnType<typeof fetchEmbedPage>>;
+        try {
+          page = await fetchEmbedPage(target);
+        } catch (e) {
+          // Last resort: let the browser load the provider directly instead of showing JSON.
+          if (e instanceof HttpError) {
+            res.writeHead(302, { location: target, 'cache-control': 'no-store' });
+            res.end();
+            return true;
+          }
+          throw e;
+        }
         res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff' });
         res.end(req.method === 'HEAD' ? undefined : injectEmbed(page.html, page.origin));
         return true;

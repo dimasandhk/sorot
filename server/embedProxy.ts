@@ -58,18 +58,31 @@ export function isProxyableUrl(value: string): boolean {
   }
 }
 
-export async function fetchEmbedPage(url: string, timeoutMs = 10_000): Promise<{ html: string; origin: string }> {
-  let res: Response;
-  try {
-    res = await fetch(url, {
-      redirect: 'follow',
-      headers: {
-        accept: 'text/html,application/xhtml+xml',
-        'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
-      },
-      signal: AbortSignal.timeout(timeoutMs),
-    });
-  } catch {
+function wait(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+export async function fetchEmbedPage(url: string, timeoutMs = 12_000): Promise<{ html: string; origin: string }> {
+  let res: Response | null = null;
+  let last: unknown;
+  // One retry covers a cold DNS/TLS handshake or a transient provider timeout.
+  for (let attempt = 0; attempt < 2 && !res; attempt++) {
+    if (attempt) await wait(300);
+    try {
+      res = await fetch(url, {
+        redirect: 'follow',
+        headers: {
+          accept: 'text/html,application/xhtml+xml',
+          'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
+        },
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+    } catch (e) {
+      last = e;
+    }
+  }
+  if (!res) {
+    console.warn('[embed] provider unreachable:', last instanceof Error ? last.message : last);
     throw new HttpError(504, 'upstream_unreachable', 'Embed provider did not respond');
   }
   if (!res.ok) throw new HttpError(502, 'upstream_error', `Embed provider answered ${res.status}`);
